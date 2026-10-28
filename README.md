@@ -91,6 +91,7 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 ## Latest writing
 
 <!-- ARTICLES:START -->
+- [GoHighLevel reminder at the wrong time? Check the Audit Log](https://talalkhawaja.com/blog/ghl-audit-logs-timezone-bug) · 27 Oct 2026<br><sub>A GoHighLevel reminder showed the wrong appointment time. The contact's Audit Log traced it to a form overwriting the timezone. My debugging order now.</sub>
 - [Fail-closed risk governor for AI trading agents (paper only)](https://talalkhawaja.com/articles/paper-trading-only-risk-governor) · 16 Oct 2026<br><sub>How ThesisCircuit keeps AI trading agents away from authority: typed theses, a critic, a deterministic risk veto and durable order intents. Paper only.</sub>
 - [Human approval is an architecture decision](https://talalkhawaja.com/articles/human-approval-is-an-architecture-decision) · 13 Oct 2026<br><sub>What QuotePilot, ScopeGuard, NeighborOps and ThesisCircuit taught me about human-in-the-loop AI agents: authority belongs in code and data, not a button.</sub>
 - [Let the model reason, not promise: building QuotePilot AI](https://talalkhawaja.com/articles/quotepilot-human-governed-quoting-agent) · 7 Oct 2026<br><sub>How QuotePilot AI keeps Qwen away from prices: schema-checked analysis, deterministic quoting tools and a mandatory human approval step before anything is sent.</sub>
