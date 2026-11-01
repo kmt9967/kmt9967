@@ -105,12 +105,12 @@ All writing: [articles](https://talalkhawaja.com/articles) · [blog](https://tal
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
+| [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 1 Nov 2026 |
 | [dark-factory-pocketful](https://github.com/kmt9967/dark-factory-pocketful) | A four-seat BAND Desktop dark factory: one task message → pocketful payments service, stages 1–4, built, reviewed and verified autonomously. | JavaScript | 5 Oct 2026 |
 | [scopeguard-ai](https://github.com/kmt9967/scopeguard-ai) · [demo](https://scopeguard-ai-rust.vercel.app) | Evidence-backed scope analysis and human approval workspace, built with Codex using GPT-5.6. | TypeScript | 28 Sep 2026 |
 | [neighborops-ai](https://github.com/kmt9967/neighborops-ai) · [demo](https://neighborops-ai.vercel.app) | Community-pantry coordination: a Strands agent handles routine requests while staff decide how scarce resources are used. Agents for… | Python | 28 Sep 2026 |
 | [quotepilot-ai](https://github.com/kmt9967/quotepilot-ai) · [case study](https://talalkhawaja.com/projects/quotepilot-ai) | Autonomous quotation and customer-intake agent powered by Qwen Cloud and Alibaba Cloud Function Compute | TypeScript | 28 Sep 2026 |
 | [thesiscircuit](https://github.com/kmt9967/thesiscircuit) · [demo](https://thesiscircuit.vercel.app) | Paper-only autonomous options agents with deterministic risk vetoes and replayable evidence. | Python | 28 Sep 2026 |
-| [locksmith-ibm-bob](https://github.com/kmt9967/locksmith-ibm-bob) · [demo](https://locksmith-ibm-bob.vercel.app) | LockSmith — catch PostgreSQL migrations that lock production; IBM Bob custom mode + parallel subagents rewrite them into verified… | TypeScript | 28 Sep 2026 |
 <!-- REPOS:END -->
 
 ## Free resources from Teqprotech
