@@ -91,11 +91,11 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 ## Latest writing
 
 <!-- ARTICLES:START -->
+- [Laravel deploy post-mortem: inodes, symlinks and ownership](https://talalkhawaja.com/blog/deploy-passed-tests-still-took-the-site-down) · 12 Nov 2026<br><sub>A candid post-mortem: a realpath cache, web-root ownership and an inode quota turned a tested Laravel deploy into downtime, twice. What changed each time.</sub>
 - [GoHighLevel reminder at the wrong time? Check the Audit Log](https://talalkhawaja.com/blog/ghl-audit-logs-timezone-bug) · 27 Oct 2026<br><sub>A GoHighLevel reminder showed the wrong appointment time. The contact's Audit Log traced it to a form overwriting the timezone. My debugging order now.</sub>
 - [Fail-closed risk governor for AI trading agents (paper only)](https://talalkhawaja.com/articles/paper-trading-only-risk-governor) · 16 Oct 2026<br><sub>How ThesisCircuit keeps AI trading agents away from authority: typed theses, a critic, a deterministic risk veto and durable order intents. Paper only.</sub>
 - [Human approval is an architecture decision](https://talalkhawaja.com/articles/human-approval-is-an-architecture-decision) · 13 Oct 2026<br><sub>What QuotePilot, ScopeGuard, NeighborOps and ThesisCircuit taught me about human-in-the-loop AI agents: authority belongs in code and data, not a button.</sub>
 - [Let the model reason, not promise: building QuotePilot AI](https://talalkhawaja.com/articles/quotepilot-human-governed-quoting-agent) · 7 Oct 2026<br><sub>How QuotePilot AI keeps Qwen away from prices: schema-checked analysis, deterministic quoting tools and a mandatory human approval step before anything is sent.</sub>
-- [What LockSmith checks before a PostgreSQL migration ships](https://talalkhawaja.com/blog/what-locksmith-checks-before-a-migration-ships) · 7 Oct 2026<br><sub>The PostgreSQL migration risks LockSmith flags, how it proves each lock in embedded Postgres, and why its blocking-time numbers are labelled as estimates.</sub>
 <!-- ARTICLES:END -->
 
 All writing: [articles](https://talalkhawaja.com/articles) · [blog](https://talalkhawaja.com/blog)
@@ -105,7 +105,7 @@ All writing: [articles](https://talalkhawaja.com/articles) · [blog](https://tal
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 10 Nov 2026 |
+| [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 11 Nov 2026 |
 | [dark-factory-pocketful](https://github.com/kmt9967/dark-factory-pocketful) | A four-seat BAND Desktop dark factory: one task message → pocketful payments service, stages 1–4, built, reviewed and verified autonomously. | JavaScript | 5 Oct 2026 |
 | [scopeguard-ai](https://github.com/kmt9967/scopeguard-ai) · [demo](https://scopeguard-ai-rust.vercel.app) | Evidence-backed scope analysis and human approval workspace, built with Codex using GPT-5.6. | TypeScript | 28 Sep 2026 |
 | [neighborops-ai](https://github.com/kmt9967/neighborops-ai) · [demo](https://neighborops-ai.vercel.app) | Community-pantry coordination: a Strands agent handles routine requests while staff decide how scarce resources are used. Agents for… | Python | 28 Sep 2026 |
