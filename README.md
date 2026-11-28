@@ -105,7 +105,7 @@ All writing: [articles](https://talalkhawaja.com/articles) · [blog](https://tal
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 26 Nov 2026 |
+| [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 27 Nov 2026 |
 | [coolcommons-ai](https://github.com/kmt9967/coolcommons-ai) · [demo](https://coolcommons-ai.vercel.app) | CoolCommons AI - urban heat resilience & community cooling planner for Karachi. Team Teqprotech, ATOX AI for Climate Hackathon at COP31. | TypeScript | 16 Nov 2026 |
 | [dark-factory-pocketful](https://github.com/kmt9967/dark-factory-pocketful) | A four-seat BAND Desktop dark factory: one task message → pocketful payments service, stages 1–4, built, reviewed and verified autonomously. | JavaScript | 5 Oct 2026 |
 | [scopeguard-ai](https://github.com/kmt9967/scopeguard-ai) · [demo](https://scopeguard-ai-rust.vercel.app) | Evidence-backed scope analysis and human approval workspace, built with Codex using GPT-5.6. | TypeScript | 28 Sep 2026 |
