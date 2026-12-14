@@ -76,12 +76,12 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 | **FundCart AI** | PayPal AI Hackathon · Devpost · 12 Nov 2026 | Submitted, results pending | Team of 3, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/fundcart-ai) · [Submission](https://devpost.com/software/fundcart-ai-find-what-you-need-fund-what-you-dream) |
 | **KhidmatConnect AI** | Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation), national final · Organiser portal · 24 Oct 2026 | **Finalist — national final, 24 Oct 2026** | Team lead, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Certificate](https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4) |
 | **Dark Factory: One Message, Four Seats** | WeAreDevelopers x BAND: Dark Factory (hackathon edition) · lablab · 5 Oct 2026 | Submitted | Team teqprotech | [Repo](https://github.com/kmt9967/dark-factory-pocketful) · [Submission](https://lablab.build/ai-hackathons/wearedevelopers-hackathon/teqprotech/dark-factory-one-message-four-seats) |
-| **LockSmith** | IBM Bob 2.0 Hackathon · lablab.ai · 27 Sep 2026 | Submitted, results pending | Solo | [Repo](https://github.com/kmt9967/locksmith-ibm-bob) · [Submission](https://lablab.ai/ai-hackathons/ibm-bob-2-hackathon/teqprotech/locksmith-ibm-bob-fixes-locking-db-migrations) |
+| **LockSmith** | IBM Bob 2.0 Hackathon · lablab.ai · 27 Sep 2026 | Submitted, results pending | Solo | [Repo](https://github.com/kmt9967/locksmith-ibm-bob) · [Submission](https://lablab.build/ai-hackathons/ibm-bob-2-hackathon/teqprotech/locksmith-ibm-bob-fixes-locking-db-migrations) |
 | **DUET** | AI Infra Summit Hackathon · lablab.ai · 16 Sep 2026 | Submitted | Team of 4 | [Repo](https://github.com/kmt9967/duet) |
 | **NeighborOps AI** | Agents for Humans Hackathon (Good Neighbor Agents track) · Devpost · 14 Sep 2026 | Submitted, results pending | Team of 4, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/neighborops-ai) · [Submission](https://devpost.com/software/neighborops-ai) |
 | **ThesisCircuit** | Alpaca AI Trading Agents Hackathon · lablab.ai · 4 Sep 2026 | Submitted | Team | [Repo](https://github.com/kmt9967/thesiscircuit) |
 | **ClientOps Memory AI** | CockroachDB × AWS Hackathon: Build with Agentic Memory · Devpost · 15 Aug 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Submission](https://devpost.com/software/clientops-memory-ai) |
-| **LaunchMap AI** | AI Factory (native.builder) Hackathon · lablab.ai · 7 Aug 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/launchmap-ai) · [Submission](https://lablab.ai/submissions/oro4wak74rts313i5diipx0z) |
+| **LaunchMap AI** | AI Factory (native.builder) Hackathon · lablab.ai · 7 Aug 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/launchmap-ai) · [Submission](https://lablab.build/submissions/oro4wak74rts313i5diipx0z) |
 | **BrandPilot Local** | AMD AI DevMaster Hackathon (Track 1, Multimodal) · GitHub · 5 Aug 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/brandpilot-local) · [Submission](https://github.com/AMD-DEV-CONTEST/Radeon-hackathon-2026-07/pull/80) |
 | **QuotePilot AI** | Global AI Hackathon Series with Qwen Cloud (Track 4) · Devpost · 19 Jul 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/quotepilot-ai) · [Submission](https://devpost.com/software/quotepilot-ai) |
 | **ScopeGuard AI** | OpenAI Build Week (Work & Productivity) · Devpost · 18 Jul 2026 | Submitted | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/scopeguard-ai) · [Submission](https://devpost.com/software/scopeguard-ai) |
@@ -92,16 +92,17 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 
 - [Certificate of Participation — National Final](https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4) · Alibaba Cloud AI Hackathon Pakistan 2026 · KhidmatConnect AI (P00542) · 24 Oct 2026 <sub>(last verified 2026-12-14)</sub>
 - [Certificate of Participation — Karachi Regional Technical Evaluation](https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG) · Alibaba Cloud AI Hackathon Pakistan 2026 · KhidmatConnect AI (P00542, Open Innovation), NASTP Karachi · 3 Oct 2026 <sub>(last verified 2026-10-08)</sub>
-- [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/ibm-bob-2-hackathon/certificate) · lablab.ai · IBM Bob 2.0 hackathon · 28 Sep 2026 <sub>(last verified 2026-09-30)</sub>
-- [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/ai-infra-summit-hackathon/certificate) · lablab.ai · AI Infra Summit Hackathon · 22 Sep 2026 <sub>(last verified 2026-09-30)</sub>
-- [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/alpaca-ai-trading-agents-hackathon/certificate) · lablab.ai · Alpaca AI Trading Agents Hackathon · 14 Sep 2026 <sub>(last verified 2026-09-30)</sub>
-- [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/amd-developer-hackathon-act-ii/certificate) · lablab.ai · AMD Developer Hackathon: ACT II · 13 Aug 2026 <sub>(last verified 2026-09-30)</sub>
-- [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/nativebuilder-build-without-limits/certificate) · lablab.ai · AI Factory · 13 Aug 2026 <sub>(last verified 2026-09-30)</sub>
+- [Certificate of Completion (Participant)](https://lablab.build/u/@kmt9967/ai-hackathons/ibm-bob-2-hackathon/certificate) · lablab.ai · IBM Bob 2.0 hackathon · 28 Sep 2026 <sub>(last verified 2026-09-30)</sub>
+- [Certificate of Completion (Participant)](https://lablab.build/u/@kmt9967/ai-hackathons/ai-infra-summit-hackathon/certificate) · lablab.ai · AI Infra Summit Hackathon · 22 Sep 2026 <sub>(last verified 2026-09-30)</sub>
+- [Certificate of Completion (Participant)](https://lablab.build/u/@kmt9967/ai-hackathons/alpaca-ai-trading-agents-hackathon/certificate) · lablab.ai · Alpaca AI Trading Agents Hackathon · 14 Sep 2026 <sub>(last verified 2026-09-30)</sub>
+- [Certificate of Completion (Participant)](https://lablab.build/u/@kmt9967/ai-hackathons/amd-developer-hackathon-act-ii/certificate) · lablab.ai · AMD Developer Hackathon: ACT II · 13 Aug 2026 <sub>(last verified 2026-09-30)</sub>
+- [Certificate of Completion (Participant)](https://lablab.build/u/@kmt9967/ai-hackathons/nativebuilder-build-without-limits/certificate) · lablab.ai · AI Factory · 13 Aug 2026 <sub>(last verified 2026-09-30)</sub>
 <!-- ACHIEVEMENTS:END -->
 
 ## Latest writing
 
 <!-- ARTICLES:START -->
+- [Four Claude Code agents, one task: build, review, release](https://teqprotech.com/insights/articles/four-claude-code-seats-one-task-message) · 14 Dec 2026<br><sub>Four Claude Code agents built and released a four-stage service from one task: generic mandates, self-contained handoffs, adversarial review.</sub>
 - [Where roofing CRM workflows break before the inspection](https://teqprotech.com/insights/articles/where-roofing-crm-workflows-break) · 14 Dec 2026<br><sub>Roofing CRM diagnosis from lead capture to booked inspection: duplicates, slow first replies, routing, follow-up gaps and booking failures, and who decides.</sub>
 <!-- ARTICLES:END -->
 
