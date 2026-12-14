@@ -57,7 +57,7 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 
 <!-- ACHIEVEMENTS:START -->
 - **Finalist — USAII Global AI Hackathon 2026** for [CivicAI Readiness Blueprint](https://devpost.com/software/civicai-readiness-blueprint): AI decision-support dashboard for community AI readiness, with a three-phase responsible-AI roadmap and human decision points.
-- **National finalist — Alibaba Cloud AI Hackathon Pakistan 2026** for [KhidmatConnect AI](https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG): qualified from the Karachi regional round to the national final (24 Oct 2026); multilingual citizen-service intake with human review.
+- **National finalist — Alibaba Cloud AI Hackathon Pakistan 2026** for [KhidmatConnect AI](https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4): qualified from the Karachi regional round to the national final (24 Oct 2026); multilingual citizen-service intake with human review.
 
 | Platform | Snapshot | Last verified |
 |---|---|---|
@@ -74,8 +74,8 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 | **ClinBridge** | #BuildHybridAI 2026 · Devpost · 9 Dec 2026 | Submitted, results pending | Team of 3, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/AqeelaUrooj/ClinBridge_FireBaseAILogicHackathon) · [Submission](https://devpost.com/software/downtimekit-hybrid-ai-charting-when-hospital-ehrs-go-down) |
 | **StudyBridge AI** | Build Your First AI App · Devpost · 7 Dec 2026 | Submitted, results pending | With [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/studybridge-ai) · [Submission](https://devpost.com/software/studybridge-ai-tpxikq) |
 | **FundCart AI** | PayPal AI Hackathon · Devpost · 12 Nov 2026 | Submitted, results pending | Team of 3, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/fundcart-ai) · [Submission](https://devpost.com/software/fundcart-ai-find-what-you-need-fund-what-you-dream) |
+| **KhidmatConnect AI** | Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation), national final · Organiser portal · 24 Oct 2026 | **Finalist — national final, 24 Oct 2026** | Team lead, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Certificate](https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4) |
 | **Dark Factory: One Message, Four Seats** | WeAreDevelopers x BAND: Dark Factory (hackathon edition) · lablab · 5 Oct 2026 | Submitted | Team teqprotech | [Repo](https://github.com/kmt9967/dark-factory-pocketful) · [Submission](https://lablab.build/ai-hackathons/wearedevelopers-hackathon/teqprotech/dark-factory-one-message-four-seats) |
-| **KhidmatConnect AI** | Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation) · Organiser portal · 3 Oct 2026 | **Finalist — national final, 24 Oct 2026** | Team lead, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Certificate](https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG) |
 | **LockSmith** | IBM Bob 2.0 Hackathon · lablab.ai · 27 Sep 2026 | Submitted, results pending | Solo | [Repo](https://github.com/kmt9967/locksmith-ibm-bob) · [Submission](https://lablab.ai/ai-hackathons/ibm-bob-2-hackathon/teqprotech/locksmith-ibm-bob-fixes-locking-db-migrations) |
 | **DUET** | AI Infra Summit Hackathon · lablab.ai · 16 Sep 2026 | Submitted | Team of 4 | [Repo](https://github.com/kmt9967/duet) |
 | **NeighborOps AI** | Agents for Humans Hackathon (Good Neighbor Agents track) · Devpost · 14 Sep 2026 | Submitted, results pending | Team of 4, with [Aqeela Urooj](https://github.com/AqeelaUrooj) | [Repo](https://github.com/kmt9967/neighborops-ai) · [Submission](https://devpost.com/software/neighborops-ai) |
@@ -90,6 +90,7 @@ An AI decision-support dashboard for community AI readiness. Transparent local s
 
 **Certificates**
 
+- [Certificate of Participation — National Final](https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4) · Alibaba Cloud AI Hackathon Pakistan 2026 · KhidmatConnect AI (P00542) · 24 Oct 2026 <sub>(last verified 2026-12-14)</sub>
 - [Certificate of Participation — Karachi Regional Technical Evaluation](https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG) · Alibaba Cloud AI Hackathon Pakistan 2026 · KhidmatConnect AI (P00542, Open Innovation), NASTP Karachi · 3 Oct 2026 <sub>(last verified 2026-10-08)</sub>
 - [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/ibm-bob-2-hackathon/certificate) · lablab.ai · IBM Bob 2.0 hackathon · 28 Sep 2026 <sub>(last verified 2026-09-30)</sub>
 - [Certificate of Completion (Participant)](https://lablab.ai/u/@kmt9967/ai-hackathons/ai-infra-summit-hackathon/certificate) · lablab.ai · AI Infra Summit Hackathon · 22 Sep 2026 <sub>(last verified 2026-09-30)</sub>
