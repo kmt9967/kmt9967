@@ -87,6 +87,22 @@ def clean(lines, banned):
     return out
 
 
+def offline_links(lines, domains):
+    """While a domain is offline (profile.json offline_domains): drop "[Case study](...)"-style links to it and
+    unlink any other link to it (keep the label), so the README never points at a dead site. Reversible: empty the list."""
+    if not domains:
+        return lines
+    host = "|".join(re.escape(d) for d in domains)
+    link = re.compile(r"\[([^\]]+)\]\(https?://(?:www\.)?(?:" + host + r")[^)]*\)")
+    out = []
+    for line in lines:
+        line = re.sub(r"(?: · )?\[Case study\]\(https?://(?:www\.)?(?:" + host + r")[^)]*\)", "", line)
+        line = link.sub(lambda m: m.group(1), line)
+        line = line.replace("| ·", "|").replace("|  ·", "|")
+        out.append(line)
+    return out
+
+
 def verified(items):
     ok = []
     for item in items:
@@ -183,7 +199,7 @@ def meta_content(page, key):
 
 
 def build_articles(cfg):
-    return build_sitemap_list(cfg["articles"], cfg["site"])
+    return build_sitemap_list(cfg["articles"], cfg["articles"].get("site", cfg["site"]))
 
 
 def build_resources(cfg):
@@ -306,7 +322,7 @@ def main():
             log(f"{name}: skipped (offline), previous content kept")
             continue
         try:
-            lines = clean(build(), banned)
+            lines = offline_links(clean(build(), banned), cfg.get("offline_domains", []))
             if not lines:
                 raise RuntimeError("section would be empty")
             text = replace_block(text, name, lines)

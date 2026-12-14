@@ -4,18 +4,20 @@
     "featured: the first entry with active=true is shown. Facts must match the ecosystem source of truth.",
     "repos.exclude: never listed in 'Recently updated'. Legacy repos (D-021) must stay here permanently.",
     "banned_term_sha256: SHA-256 of lower-case words/domains that must never appear; any generated line containing one is dropped (hashed so the terms themselves are not published).",
-    "resources: free resources on teqprotech.com, read from its live sitemap (only indexable pages appear, so gated resources never leak early)."
+    "resources: free resources on teqprotech.com, read from its live sitemap (only indexable pages appear, so gated resources never leak early).",
+    "offline_domains: TEMPORARY (2026-12-14) domains that are down; links to them are dropped/unlinked in generated sections. talalkhawaja.com expired 2026-11-28. Restore: empty the list, and put articles back to _articles_when_online."
   ],
   "user": "kmt9967",
   "site": "https://talalkhawaja.com",
   "articles": {
-    "sitemap": "https://talalkhawaja.com/sitemap.xml",
+    "site": "https://teqprotech.com",
+    "sitemap": "https://teqprotech.com/sitemap.xml",
     "path_prefixes": [
-      "/articles/",
-      "/blog/"
+      "/insights/articles/",
+      "/insights/blog/"
     ],
     "limit": 5,
-    "empty_text": "Technical write-ups from shipped systems are on the way. Until they are published, the [case studies](https://talalkhawaja.com/projects) are the long version."
+    "empty_text": "Write-ups are listed at [teqprotech.com/insights](https://teqprotech.com/insights)."
   },
   "resources": {
     "site": "https://teqprotech.com",
@@ -41,10 +43,6 @@
       ],
       "repo": "kmt9967/civicai-readiness-blueprint",
       "links": [
-        {
-          "label": "Case study",
-          "url": "https://talalkhawaja.com/projects/civicai-readiness-blueprint"
-        },
         {
           "label": "Live demo",
           "url": "https://civicai-readiness-blueprint.vercel.app"
@@ -82,5 +80,17 @@
   "banned_term_sha256": [
     "ba94f3933307554e5edb84cc6ed8cfc3eaa444ca747039904460dc7fc51cc56b",
     "a1586a25716693562460e9c563fc4bb29e6f70c06246c91249b93e8b26307324"
-  ]
+  ],
+  "offline_domains": [
+    "talalkhawaja.com"
+  ],
+  "_articles_when_online": {
+    "sitemap": "https://talalkhawaja.com/sitemap.xml",
+    "path_prefixes": [
+      "/articles/",
+      "/blog/"
+    ],
+    "limit": 5,
+    "empty_text": "Technical write-ups from shipped systems are on the way. Until they are published, the [case studies](https://talalkhawaja.com/projects) are the long version."
+  }
 }

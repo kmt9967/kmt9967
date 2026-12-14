@@ -20,51 +20,123 @@
     {
       "title": "Finalist — USAII Global AI Hackathon 2026",
       "project": "CivicAI Readiness Blueprint",
-      "url": "https://talalkhawaja.com/projects/civicai-readiness-blueprint",
+      "url": "https://devpost.com/software/civicai-readiness-blueprint",
       "detail": "AI decision-support dashboard for community AI readiness, with a three-phase responsible-AI roadmap and human decision points.",
       "status": "verified",
       "verified_on": "2026-09-27"
+    },
+    {
+      "title": "National finalist — Alibaba Cloud AI Hackathon Pakistan 2026",
+      "project": "KhidmatConnect AI",
+      "url": "https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG",
+      "detail": "qualified from the Karachi regional round to the national final (24 Oct 2026); multilingual citizen-service intake with human review.",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "Evidence: organiser emails 20 Oct 2026 'your project has qualified for the national final', 22 Oct national-final pass, 26 Oct 'national final certificate of participation' (talal9967 Gmail). Finalist = reached the national final; no placement claimed."
     }
   ],
   "platform_stats": [
     {
-      "platform": "lablab.ai",
-      "url": "https://lablab.ai/u/@kmt9967",
+      "platform": "lablab",
+      "url": "https://lablab.build/u/@kmt9967",
       "facts": [
-        "Elite level",
-        "3,865 points",
-        "Leaderboard #15",
-        "10 events",
-        "5 submissions"
+        "Legend level",
+        "4,454 points",
+        "Leaderboard #10",
+        "11 events",
+        "7 submissions"
       ],
       "status": "verified",
-      "verified_on": "2026-09-30"
+      "verified_on": "2026-12-14"
     },
     {
       "platform": "Devpost",
       "url": "https://devpost.com/Kmt9967",
       "facts": [
-        "6 hackathons",
-        "8 projects"
+        "9 hackathons",
+        "11 projects"
       ],
       "status": "verified",
-      "verified_on": "2026-09-27"
+      "verified_on": "2026-12-14"
     }
   ],
   "hackathons": [
+    {
+      "project": "HealthGuard AI",
+      "event": "AGENT STACK 48: AI Agents & Tools Hackathon (Track 02, Human+Tech)",
+      "platform": "lablab",
+      "date": "2026-12-13",
+      "result": "Submitted, results pending",
+      "team": "Team",
+      "submission": "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon/agentx/health-guard-ai",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "lablab submission page (team Agent_x, created 13 Dec 2026) + participation certificate email 14 Dec. Repo belongs to another team member: not linked."
+    },
+    {
+      "project": "ClinBridge",
+      "event": "#BuildHybridAI 2026",
+      "platform": "Devpost",
+      "date": "2026-12-09",
+      "result": "Submitted, results pending",
+      "team": "Team of 3, with Aqeela Urooj",
+      "repo": "https://github.com/AqeelaUrooj/ClinBridge_FireBaseAILogicHackathon",
+      "submission": "https://devpost.com/software/downtimekit-hybrid-ai-charting-when-hospital-ehrs-go-down",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "Devpost project page (submitted to #BuildHybridAI 2026; team list shows Talal, Aqeela Urooj + 1). Submissions closed by 10 Dec 2026 (Devpost feedback email); exact submit date not shown, 9 Dec used as the last day before close."
+    },
+    {
+      "project": "StudyBridge AI",
+      "event": "Build Your First AI App",
+      "platform": "Devpost",
+      "date": "2026-12-07",
+      "result": "Submitted, results pending",
+      "team": "With Aqeela Urooj",
+      "repo": "https://github.com/kmt9967/studybridge-ai",
+      "submission": "https://devpost.com/software/studybridge-ai-tpxikq",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "Devpost 'Submission confirmed: StudyBridge AI' email 7 Dec 2026; project page team list."
+    },
+    {
+      "project": "FundCart AI",
+      "event": "PayPal AI Hackathon",
+      "platform": "Devpost",
+      "date": "2026-11-12",
+      "result": "Submitted, results pending",
+      "team": "Team of 3, with Aqeela Urooj",
+      "repo": "https://github.com/kmt9967/fundcart-ai",
+      "submission": "https://devpost.com/software/fundcart-ai-find-what-you-need-fund-what-you-dream",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "Devpost 'Submission confirmed: FundCart AI' email 12 Nov 2026; project page team list (Talal, Aqeela Urooj + 1)."
+    },
+    {
+      "project": "Dark Factory: One Message, Four Seats",
+      "event": "WeAreDevelopers x BAND: Dark Factory (hackathon edition)",
+      "platform": "lablab",
+      "date": "2026-10-05",
+      "result": "Submitted",
+      "team": "Team teqprotech",
+      "repo": "https://github.com/kmt9967/dark-factory-pocketful",
+      "submission": "https://lablab.build/ai-hackathons/wearedevelopers-hackathon/teqprotech/dark-factory-one-message-four-seats",
+      "status": "verified",
+      "verified_on": "2026-12-14",
+      "_note": "lablab submission page + participation certificate email."
+    },
     {
       "project": "KhidmatConnect AI",
       "event": "Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation)",
       "platform": "Organiser portal",
       "date": "2026-10-03",
-      "result": "Participation — Karachi Regional Technical Evaluation",
+      "result": "Finalist — national final, 24 Oct 2026",
       "team": "Team lead, with Aqeela Urooj",
-      "repo": "https://github.com/kmt9967/KhidmatConnect-AI",
       "case_study": "https://talalkhawaja.com/projects/khidmatconnect-ai",
       "certificate": "https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG",
       "status": "verified",
-      "verified_on": "2026-10-08",
-      "_note": "D-038: Certificate of Participation KHI-03OCT26-P00542-1 (verification page, 2026-10-08). Participation only, never a placement. Team: Talal Khawaja (team lead, as on the certificate) and Aqeela Urooj, his partner on the project, per Talal's written confirmation 2026-10-09 (D-024 evidence, D-039). Nobody else is named."
+      "verified_on": "2026-12-14",
+      "_note": "D-038: Certificate of Participation KHI-03OCT26-P00542-1 (verification page, 2026-10-08). Participation only, never a placement. Team: Talal Khawaja (team lead, as on the certificate) and Aqeela Urooj, his partner on the project, per Talal's written confirmation 2026-10-09 (D-024 evidence, D-039). Nobody else is named. | 2026-12-14: qualified for the national final (organiser email 20 Oct), national-final certificate of participation 26 Oct. No placement."
     },
     {
       "project": "LockSmith",
