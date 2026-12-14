@@ -19,7 +19,7 @@ I'm **Talal Khawaja**, an AI engineer and full-stack developer. I build AI agent
 - **Production Manager (CRM & automation operations)** since March 2025: GoHighLevel automation, AI booking bots, integrations, email deliverability and web builds.
 - **Founder of [Teqprotech](https://teqprotech.com)** since September 2021, a small remote software studio.
 - **Full-stack developer (PHP / Laravel, TypeScript, Python)** since 2020.
-- **2x AI hackathon finalist** (USAII Global AI Hackathon 2026; Alibaba Cloud AI Hackathon Pakistan 2026 national final), 20+ hackathon entries in 2026.
+- **2x AI hackathon finalist** (USAII Global AI Hackathon 2026; Alibaba Cloud AI Hackathon Pakistan 2026 national final), 18 hackathon submissions in 2026.
 
 Open to AI engineering, AI automation and full-stack roles, and to freelance AI agent and automation work.
 
@@ -28,8 +28,8 @@ Open to AI engineering, AI automation and full-stack roles, and to freelance AI 
 | Area | In practice |
 |---|---|
 | **AI agents & agentic systems** | Agents that call deterministic tools and stop for a person at the decisions that matter: [QuotePilot AI](https://github.com/kmt9967/quotepilot-ai) (quotes), [FundCart AI](https://github.com/kmt9967/fundcart-ai) (payments), [NeighborOps AI](https://github.com/kmt9967/neighborops-ai) (scarce resources), [ThesisCircuit](https://github.com/kmt9967/thesiscircuit) (risk vetoes). |
-| **AI-assisted engineering** | Daily work with **Claude Code** and **Codex**: [ScopeGuard AI](https://github.com/kmt9967/scopeguard-ai) was built with Codex, and [Dark Factory](https://github.com/kmt9967/dark-factory-pocketful) runs four Claude Code seats (architect, implementer, reviewer, verifier) that build, review and verify a service from one task message. |
-| **MCP integrations** | Model Context Protocol servers and clients that give an assistant safe, scoped access to real systems, e.g. managing a live WordPress site through Claude, MCP and WP-CLI. |
+| **AI-assisted engineering** | Daily work with **Claude Code** and **Codex**: [ScopeGuard AI](https://github.com/kmt9967/scopeguard-ai) was built with Codex, and [Dark Factory](https://github.com/kmt9967/dark-factory-pocketful) runs four Claude Code seats (architect, implementer, reviewer, verifier) that build, review and verify a service from one task message ([write-up](https://teqprotech.com/insights/articles/four-claude-code-seats-one-task-message)). |
+| **MCP integrations** | Day-to-day operations through Model Context Protocol servers in Claude Code (browser automation, GitHub, email), each scoped to one project and one browser profile so an agent cannot cross accounts. |
 | **Voice AI** | Voice-first interfaces and phone agents: [DUET](https://github.com/kmt9967/duet) (spoken instructions to a two-arm robot simulator), AI booking agents and a Twilio Voice desktop dialer for day-to-day operations. |
 | **AI automation & CRM** | GoHighLevel workflows, AI booking bots, lead routing and reporting; triggers and hand-offs that remove repetitive work. |
 | **Multilingual AI** | English, Urdu and Roman Urdu: [StudyBridge AI](https://github.com/kmt9967/studybridge-ai) and KhidmatConnect AI. |
