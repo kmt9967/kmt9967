@@ -28,11 +28,11 @@
     {
       "title": "National finalist — Alibaba Cloud AI Hackathon Pakistan 2026",
       "project": "KhidmatConnect AI",
-      "url": "https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG",
+      "url": "https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4",
       "detail": "qualified from the Karachi regional round to the national final (24 Oct 2026); multilingual citizen-service intake with human review.",
       "status": "verified",
       "verified_on": "2026-12-14",
-      "_note": "Evidence: organiser emails 20 Oct 2026 'your project has qualified for the national final', 22 Oct national-final pass, 26 Oct 'national final certificate of participation' (talal9967 Gmail). Finalist = reached the national final; no placement claimed."
+      "_note": "Evidence: organiser emails 20 Oct 2026 'your project has qualified for the national final', 22 Oct national-final pass, 26 Oct 'national final certificate of participation' (talal9967 Gmail). Finalist = reached the national final; no placement claimed. Link = Talal's own national-final certificate FNL-24OCT26-P00542-1 (never the teammate's)."
     }
   ],
   "platform_stats": [
@@ -127,13 +127,13 @@
     },
     {
       "project": "KhidmatConnect AI",
-      "event": "Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation)",
+      "event": "Alibaba Cloud AI Hackathon Pakistan 2026 (Open Innovation), national final",
       "platform": "Organiser portal",
-      "date": "2026-10-03",
+      "date": "2026-10-24",
       "result": "Finalist — national final, 24 Oct 2026",
       "team": "Team lead, with Aqeela Urooj",
       "case_study": "https://talalkhawaja.com/projects/khidmatconnect-ai",
-      "certificate": "https://aihackathon.cognix-pk.com/certificate/99JJ-M3F0-Z4VG",
+      "certificate": "https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4",
       "status": "verified",
       "verified_on": "2026-12-14",
       "_note": "D-038: Certificate of Participation KHI-03OCT26-P00542-1 (verification page, 2026-10-08). Participation only, never a placement. Team: Talal Khawaja (team lead, as on the certificate) and Aqeela Urooj, his partner on the project, per Talal's written confirmation 2026-10-09 (D-024 evidence, D-039). Nobody else is named. | 2026-12-14: qualified for the national final (organiser email 20 Oct), national-final certificate of participation 26 Oct. No placement."
@@ -280,6 +280,15 @@
     }
   ],
   "certificates": [
+    {
+      "title": "Certificate of Participation — National Final",
+      "url": "https://aihackathon.cognix-pk.com/certificate/4G9Z-ZKNB-NFJ4",
+      "issuer": "Alibaba Cloud AI Hackathon Pakistan 2026",
+      "event": "KhidmatConnect AI (P00542)",
+      "date": "2026-10-24",
+      "status": "verified",
+      "verified_on": "2026-12-14"
+    },
     {
       "title": "Certificate of Participation — Karachi Regional Technical Evaluation",
       "issuer": "Alibaba Cloud AI Hackathon Pakistan 2026",
