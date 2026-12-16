@@ -113,7 +113,7 @@ All writing: [teqprotech.com/insights](https://teqprotech.com/insights)
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [hearsay](https://github.com/kmt9967/hearsay) · [demo](https://kmt9967.github.io/hearsay/) | An open-world browser game where the only wanted level is what people say about you. | JavaScript | 15 Dec 2026 |
+| [hearsay](https://github.com/kmt9967/hearsay) · [demo](https://kmt9967.github.io/hearsay/) | An open-world browser game where the only wanted level is what people say about you. | JavaScript | 16 Dec 2026 |
 | [rehearse-qnx](https://github.com/kmt9967/rehearse-qnx) · [demo](https://kmt9967.github.io/rehearse-qnx/) | Run compiled QNX 8.0 programs through their possible thread schedules on your own computer, and replay the one that deadlocks. | Python | 15 Dec 2026 |
 | [studybridge-ai](https://github.com/kmt9967/studybridge-ai) · [demo](https://studybridge-ai-ten.vercel.app) | StudyBridge AI: learn without language barriers. AI study assistant (English, Urdu, Roman Urdu) for documents: tutor Q&A with citations,… | JavaScript | 7 Dec 2026 |
 | [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 29 Nov 2026 |
