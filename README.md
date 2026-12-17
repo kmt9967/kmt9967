@@ -113,12 +113,12 @@ All writing: [teqprotech.com/insights](https://teqprotech.com/insights)
 <!-- REPOS:START -->
 | Repository | What it is | Language | Updated |
 |---|---|---|---|
-| [hearsay](https://github.com/kmt9967/hearsay) · [demo](https://kmt9967.github.io/hearsay/) | An open-world browser game where the only wanted level is what people say about you. | JavaScript | 16 Dec 2026 |
+| [hearsay](https://github.com/kmt9967/hearsay) · [demo](https://kmt9967.github.io/hearsay/) | An open-world browser game where the only wanted level is what people say about you. | JavaScript | 17 Dec 2026 |
+| [dark-factory-exposure](https://github.com/kmt9967/dark-factory-exposure) · [demo](https://youtu.be/hNE3gGnft5c) | Exposure, a security planning service built by five AI seats in one BAND room from one message. Dark Factory Hackathon entry. | Go | 17 Dec 2026 |
 | [rehearse-qnx](https://github.com/kmt9967/rehearse-qnx) · [demo](https://kmt9967.github.io/rehearse-qnx/) | Run compiled QNX 8.0 programs through their possible thread schedules on your own computer, and replay the one that deadlocks. | Python | 15 Dec 2026 |
 | [studybridge-ai](https://github.com/kmt9967/studybridge-ai) · [demo](https://studybridge-ai-ten.vercel.app) | StudyBridge AI: learn without language barriers. AI study assistant (English, Urdu, Roman Urdu) for documents: tutor Q&A with citations,… | JavaScript | 7 Dec 2026 |
 | [fundcart-ai](https://github.com/kmt9967/fundcart-ai) · [demo](https://fundcart-ai.vercel.app) | FundCart AI — AI shopping research + community funding with PayPal Sandbox and human-approved purchases (PayPal AI Hackathon 2026) | TypeScript | 29 Nov 2026 |
 | [coolcommons-ai](https://github.com/kmt9967/coolcommons-ai) · [demo](https://coolcommons-ai.vercel.app) | CoolCommons AI - urban heat resilience & community cooling planner for Karachi. Team Teqprotech, ATOX AI for Climate Hackathon at COP31. | TypeScript | 16 Nov 2026 |
-| [dark-factory-pocketful](https://github.com/kmt9967/dark-factory-pocketful) | A four-seat BAND Desktop dark factory: one task message → pocketful payments service, stages 1–4, built, reviewed and verified autonomously. | JavaScript | 5 Oct 2026 |
 <!-- REPOS:END -->
 
 ## Free resources from Teqprotech
